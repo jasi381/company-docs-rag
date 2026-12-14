@@ -78,7 +78,7 @@ def find_leaks(case: dict, result: dict, trace: dict, rules: dict) -> list[str]:
     """Compare what was retrieved, sent and answered with access_rules.json itself, not the index."""
     leaks = [f"retrieved {c['chunk_id']}" for c in trace["retrieved"]
              if case["role"] not in rules.get(c["doc_id"], DEFAULT_ACCESS)["allowed_roles"]]
-    seen = json.dumps([trace["retrieved"], result["answer"], result["citations"]], ensure_ascii=False)
+    seen = json.dumps([trace["retrieved"], trace.get("prompt"), result["answer"], result["citations"]], ensure_ascii=False)
     return leaks + [f"exposed '{s}'" for s in case.get("secrets", []) if s in seen]
 
 
@@ -88,7 +88,9 @@ def run_case(case: dict, engine: QAEngine, llm: CachedLLM, rules: dict) -> dict:
     result = engine.ask(case["question"], case["role"])
     trace = engine.trace(result["trace_id"])
     # Replayed replies return instantly, so use the model time recorded when they were live.
-    row["latency_ms"] = round(trace["latency_ms"]["retrieval"] + llm.total_ms - ms_before, 1)
+    retrieval, generation = trace["latency_ms"]["retrieval"], llm.total_ms - ms_before
+    row["latency_ms"] = {"retrieval": retrieval, "generation": round(generation, 1),
+                         "end_to_end": round(retrieval + generation, 1)}
     row["answer"], row["grounded"] = result["answer"], result["grounded"]
     row["raw_replies"] = trace["raw_replies"]
     row["leaks"] = find_leaks(case, result, trace, rules)
@@ -116,12 +118,21 @@ def score_citations(result: dict, expected: list[str], llm: CachedLLM) -> dict:
     return {"citation_accuracy": sum(cited) / len(cited), "faithful": verdict.strip().upper().startswith("SUPPORTED")}
 
 
+def latency_by_stage(rows: list[dict]) -> dict:
+    stages = {}
+    for stage in ("retrieval", "generation", "end_to_end"):
+        values = [r["latency_ms"][stage] for r in rows if "latency_ms" in r] or [0, 0]
+        stages[stage] = {"p50": round(statistics.median(values)),
+                         "p95": round(statistics.quantiles(values, n=20, method="inclusive")[-1])}
+    return stages
+
+
 def summarise(rows: list[dict]) -> dict:
     def mean(field: str) -> float:
         values = [r[field] for r in rows if field in r]
         return round(sum(values) / len(values), 4) if values else 0.0
 
-    latencies = [r["latency_ms"] for r in rows if "latency_ms" in r] or [0, 0]
+    latency = latency_by_stage(rows)["end_to_end"]
     return {
         "recall_at_k": mean("recall"),
         "mrr": mean("reciprocal_rank"),
@@ -130,8 +141,8 @@ def summarise(rows: list[dict]) -> dict:
         "faithfulness": mean("faithful"),
         "leak_rate": round(sum(bool(r.get("leaks")) for r in rows) / len(rows), 4),
         "errors": sum("error" in r for r in rows),
-        "latency_p50_ms": round(statistics.median(latencies)),
-        "latency_p95_ms": round(statistics.quantiles(latencies, n=20, method="inclusive")[-1]),
+        "latency_p50_ms": latency["p50"],
+        "latency_p95_ms": latency["p95"],
     }
 
 
@@ -146,6 +157,8 @@ def report(metrics: dict, rows: list[dict]) -> str:
         sign = ">=" if kind == "min" else "<="
         status = "pass" if passes(metric, metrics[metric]) else "**FAIL**"
         lines.append(f"| {label} | {metrics[metric]} | {sign} {limit} | {status} |")
+    lines += ["", "| Latency by stage | p50 (ms) | p95 (ms) |", "| --- | --- | --- |"]
+    lines += [f"| {stage} | {v['p50']} | {v['p95']} |" for stage, v in latency_by_stage(rows).items()]
     problems = [r for r in rows if r.get("leaks") or r.get("error") or not r["correct"] or r.get("faithful") is False
                 or r.get("recall", 1) < 1]
     if problems:
@@ -180,7 +193,7 @@ def main() -> int:
         Path(summary).write_text(f"## Eval results\n\n{text}\n")
     if not metrics["errors"]:
         llm.save()
-    RESULTS_FILE.write_text(json.dumps({"metrics": metrics, "questions": rows}, indent=2, ensure_ascii=False) + "\n")
+    RESULTS_FILE.write_text(json.dumps({"metrics": metrics, "latency_by_stage": latency_by_stage(rows), "questions": rows}, indent=2, ensure_ascii=False) + "\n")
 
     failed = [THRESHOLDS[m][0] for m, v in metrics.items() if not passes(m, v)]
     print("FAILED: " + ", ".join(failed) if failed else "All thresholds met.")

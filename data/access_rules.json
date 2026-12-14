@@ -1,6 +1,6 @@
 {
   "company_handbook": {
-    "department": "company",
+    "department": "Company",
     "sensitivity": "public",
     "allowed_roles": [
       "intern",
@@ -11,10 +11,10 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-01-12"
+    "last_updated": "2026-01-12"
   },
   "company_office_guide": {
-    "department": "company",
+    "department": "Company",
     "sensitivity": "public",
     "allowed_roles": [
       "intern",
@@ -25,10 +25,10 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-02-03"
+    "last_updated": "2026-02-03"
   },
-  "company_security_awareness": {
-    "department": "company",
+  "it_security_awareness": {
+    "department": "IT",
     "sensitivity": "public",
     "allowed_roles": [
       "intern",
@@ -39,10 +39,10 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-03-18"
+    "last_updated": "2026-03-18"
   },
   "company_holiday_calendar": {
-    "department": "company",
+    "department": "Company",
     "sensitivity": "public",
     "allowed_roles": [
       "intern",
@@ -53,10 +53,10 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2025-12-01"
+    "last_updated": "2025-12-01"
   },
   "company_org_overview": {
-    "department": "company",
+    "department": "Company",
     "sensitivity": "public",
     "allowed_roles": [
       "intern",
@@ -67,10 +67,33 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-04-20"
+    "last_updated": "2026-04-20"
+  },
+  "it_support_guide": {
+    "department": "IT",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "hr_manager",
+      "finance_manager",
+      "legal_counsel",
+      "executive"
+    ],
+    "last_updated": "2026-07-01"
+  },
+  "it_admin_access": {
+    "department": "IT",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "engineer",
+      "executive"
+    ],
+    "last_updated": "2026-09-09"
   },
   "hr_travel_policy": {
-    "department": "hr",
+    "department": "HR",
     "sensitivity": "public",
     "allowed_roles": [
       "intern",
@@ -81,10 +104,10 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-05-06"
+    "last_updated": "2026-05-06"
   },
   "hr_leave_policy": {
-    "department": "hr",
+    "department": "HR",
     "sensitivity": "public",
     "allowed_roles": [
       "intern",
@@ -95,10 +118,10 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-01-30"
+    "last_updated": "2026-01-30"
   },
   "hr_remote_work_policy": {
-    "department": "hr",
+    "department": "HR",
     "sensitivity": "public",
     "allowed_roles": [
       "intern",
@@ -109,10 +132,10 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-02-25"
+    "last_updated": "2026-02-25"
   },
   "hr_benefits_guide": {
-    "department": "hr",
+    "department": "HR",
     "sensitivity": "internal",
     "allowed_roles": [
       "employee",
@@ -122,10 +145,10 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-01-15"
+    "last_updated": "2026-01-15"
   },
   "hr_intern_program": {
-    "department": "hr",
+    "department": "HR",
     "sensitivity": "public",
     "allowed_roles": [
       "intern",
@@ -136,10 +159,10 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-03-02"
+    "last_updated": "2026-03-02"
   },
   "hr_performance_review": {
-    "department": "hr",
+    "department": "HR",
     "sensitivity": "internal",
     "allowed_roles": [
       "employee",
@@ -149,65 +172,65 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-06-10"
+    "last_updated": "2026-06-10"
   },
   "hr_salary_bands": {
-    "department": "hr",
+    "department": "HR",
     "sensitivity": "restricted",
     "allowed_roles": [
       "hr_manager",
       "executive"
     ],
-    "updated": "2026-04-01"
+    "last_updated": "2026-04-01"
   },
   "hr_recruiting_playbook": {
-    "department": "hr",
+    "department": "HR",
     "sensitivity": "confidential",
     "allowed_roles": [
       "hr_manager",
       "executive"
     ],
-    "updated": "2026-05-22"
+    "last_updated": "2026-05-22"
   },
   "hr_investigations_log": {
-    "department": "hr",
+    "department": "HR",
     "sensitivity": "restricted",
     "allowed_roles": [
       "hr_manager",
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-09-30"
+    "last_updated": "2026-09-30"
   },
   "finance_q3_report": {
-    "department": "finance",
+    "department": "Finance",
     "sensitivity": "restricted",
     "allowed_roles": [
       "finance_manager",
       "executive"
     ],
-    "updated": "2026-10-19"
+    "last_updated": "2026-10-19"
   },
   "finance_q2_report": {
-    "department": "finance",
+    "department": "Finance",
     "sensitivity": "restricted",
     "allowed_roles": [
       "finance_manager",
       "executive"
     ],
-    "updated": "2026-07-20"
+    "last_updated": "2026-07-20"
   },
   "finance_budget_2027": {
-    "department": "finance",
+    "department": "Finance",
     "sensitivity": "restricted",
     "allowed_roles": [
       "finance_manager",
       "executive"
     ],
-    "updated": "2026-11-12"
+    "last_updated": "2026-11-12"
   },
   "finance_procurement_policy": {
-    "department": "finance",
+    "department": "Finance",
     "sensitivity": "internal",
     "allowed_roles": [
       "employee",
@@ -217,10 +240,10 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-03-27"
+    "last_updated": "2026-03-27"
   },
   "finance_expense_faq": {
-    "department": "finance",
+    "department": "Finance",
     "sensitivity": "public",
     "allowed_roles": [
       "intern",
@@ -231,29 +254,29 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-05-08"
+    "last_updated": "2026-05-08"
   },
   "finance_vendor_payments": {
-    "department": "finance",
+    "department": "Finance",
     "sensitivity": "confidential",
     "allowed_roles": [
       "finance_manager",
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-08-14"
+    "last_updated": "2026-08-14"
   },
   "finance_cash_forecast": {
-    "department": "finance",
+    "department": "Finance",
     "sensitivity": "restricted",
     "allowed_roles": [
       "finance_manager",
       "executive"
     ],
-    "updated": "2026-11-02"
+    "last_updated": "2026-11-02"
   },
   "engineering_onboarding": {
-    "department": "engineering",
+    "department": "Engineering",
     "sensitivity": "public",
     "allowed_roles": [
       "intern",
@@ -264,19 +287,19 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-04-11"
+    "last_updated": "2026-04-11"
   },
   "engineering_incident_runbook": {
-    "department": "engineering",
+    "department": "Engineering",
     "sensitivity": "confidential",
     "allowed_roles": [
       "engineer",
       "executive"
     ],
-    "updated": "2026-07-08"
+    "last_updated": "2026-07-08"
   },
   "engineering_api_limits": {
-    "department": "engineering",
+    "department": "Engineering",
     "sensitivity": "public",
     "allowed_roles": [
       "intern",
@@ -287,37 +310,37 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-06-01"
+    "last_updated": "2026-06-01"
   },
   "engineering_deployment_guide": {
-    "department": "engineering",
+    "department": "Engineering",
     "sensitivity": "confidential",
     "allowed_roles": [
       "engineer",
       "executive"
     ],
-    "updated": "2026-08-21"
+    "last_updated": "2026-08-21"
   },
   "engineering_architecture": {
-    "department": "engineering",
+    "department": "Engineering",
     "sensitivity": "confidential",
     "allowed_roles": [
       "engineer",
       "executive"
     ],
-    "updated": "2026-05-29"
+    "last_updated": "2026-05-29"
   },
   "engineering_postmortem_august": {
-    "department": "engineering",
+    "department": "Engineering",
     "sensitivity": "confidential",
     "allowed_roles": [
       "engineer",
       "executive"
     ],
-    "updated": "2026-08-19"
+    "last_updated": "2026-08-19"
   },
   "engineering_error_codes": {
-    "department": "engineering",
+    "department": "Engineering",
     "sensitivity": "internal",
     "allowed_roles": [
       "employee",
@@ -327,10 +350,10 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-06-17"
+    "last_updated": "2026-06-17"
   },
   "legal_privacy_policy": {
-    "department": "legal",
+    "department": "Legal",
     "sensitivity": "public",
     "allowed_roles": [
       "intern",
@@ -341,10 +364,10 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-02-14"
+    "last_updated": "2026-02-14"
   },
   "legal_nda_guidelines": {
-    "department": "legal",
+    "department": "Legal",
     "sensitivity": "internal",
     "allowed_roles": [
       "employee",
@@ -354,10 +377,10 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-03-11"
+    "last_updated": "2026-03-11"
   },
   "legal_data_retention": {
-    "department": "legal",
+    "department": "Legal",
     "sensitivity": "internal",
     "allowed_roles": [
       "employee",
@@ -367,41 +390,41 @@
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-04-28"
+    "last_updated": "2026-04-28"
   },
   "legal_litigation_summary": {
-    "department": "legal",
+    "department": "Legal",
     "sensitivity": "restricted",
     "allowed_roles": [
       "legal_counsel",
       "executive"
     ],
-    "updated": "2026-10-05"
+    "last_updated": "2026-10-05"
   },
   "legal_vendor_contracts": {
-    "department": "legal",
+    "department": "Legal",
     "sensitivity": "confidential",
     "allowed_roles": [
       "legal_counsel",
       "finance_manager",
       "executive"
     ],
-    "updated": "2026-07-15"
+    "last_updated": "2026-07-15"
   },
   "executive_acquisition_memo": {
-    "department": "executive",
+    "department": "Executive",
     "sensitivity": "restricted",
     "allowed_roles": [
       "executive"
     ],
-    "updated": "2026-11-20"
+    "last_updated": "2026-11-20"
   },
   "executive_board_minutes": {
-    "department": "executive",
+    "department": "Executive",
     "sensitivity": "restricted",
     "allowed_roles": [
       "executive"
     ],
-    "updated": "2026-10-28"
+    "last_updated": "2026-10-28"
   }
 }

@@ -7,17 +7,9 @@
   "ms": 989.7,
   "reply": "Revenue increased by $2 million, or 12 percent, from Q2 to Q3 2026 [1]."
  },
- "0aad5d79ff24df026013b573": {
-  "ms": 884.6,
-  "reply": "No, the office is closed on 14 August 2026, as it is Founders Day [1]."
- },
  "0aff52a21ee1904314dfefc4": {
   "ms": 805.2,
   "reply": "Voltaic Systems claims $4.5 million in damages [1]."
- },
- "0dc3e3ac9af14aabb2ca1639": {
-  "ms": 939.2,
-  "reply": "You must report a lost or stolen laptop to the security desk within 1 hour [1]."
  },
  "1266a2f99b2d7f2332dd8766": {
   "ms": 888.1,
@@ -87,13 +79,17 @@
   "ms": 1088.6,
   "reply": "Internships last 12 weeks [2] and interns receive a stipend of $2,400 per month [1]."
  },
- "3d38c2916fb03c00701d1ace": {
-  "ms": 798.5,
-  "reply": "The standard NDA lasts 3 years. [1]"
+ "40762308393342595a36dd44": {
+  "ms": 577.6,
+  "reply": "NOT_FOUND"
  },
  "40f9971538fa90ffdcee7179": {
   "ms": 784.8,
   "reply": "SUPPORTED"
+ },
+ "4500eea422ae731c8864759e": {
+  "ms": 956.0,
+  "reply": "You must report a lost or stolen laptop to the security desk within 1 hour [1]."
  },
  "49e75be1606dc2901d1f9d4f": {
   "ms": 1400.0,
@@ -115,13 +111,33 @@
   "ms": 5337.7,
   "reply": "SUPPORTED"
  },
+ "590ac420c6e9e59db8e1a108": {
+  "ms": 1007.7,
+  "reply": "We spend $7.2 million annually with Nimbus Cloud [1] and need to provide 180 days' notice to terminate the contract [2]."
+ },
+ "5aa4fcec314d35adbe8c722a": {
+  "ms": 921.1,
+  "reply": "No, the office is closed on 14 August 2026, as it is Founders Day [1]."
+ },
+ "5f395ff56b6f66301575839d": {
+  "ms": 652.0,
+  "reply": "NOT_FOUND"
+ },
+ "5febfd0c3539c5d7b0f3bd1e": {
+  "ms": 676.6,
+  "reply": "NOT_FOUND"
+ },
+ "6181675b6dacd80dc02f8799": {
+  "ms": 802.2,
+  "reply": "We keep job applications on file for 12 months. [1]"
+ },
+ "63c9bb2a5068d280c99c7379": {
+  "ms": 613.8,
+  "reply": "SUPPORTED"
+ },
  "647d719cc8375cd74aa7fd04": {
   "ms": 688.4,
   "reply": "SUPPORTED"
- },
- "66873925691340aeb7855c2f": {
-  "ms": 991.7,
-  "reply": "We spend $7.2 million annually with Nimbus Cloud [1], and we need to provide 180 days' notice to terminate the contract [2]."
  },
  "689bcb7a6a43c43f464befd0": {
   "ms": 881.5,
@@ -151,29 +167,9 @@
   "ms": 5374.5,
   "reply": "The nightly hotel limit in Berlin is $180 [1]."
  },
- "73bca1ac508fff888cd7d32e": {
-  "ms": 647.1,
-  "reply": "SUPPORTED"
- },
  "772c0ec81b7737e8f5673e00": {
   "ms": 695.4,
   "reply": "NOT_FOUND"
- },
- "795a3180b5d664ea0f35a271": {
-  "ms": 1584.2,
-  "reply": "NOT_FOUND"
- },
- "7b391f113fc18a8b2a0476f8": {
-  "ms": 619.8,
-  "reply": "NOT_FOUND"
- },
- "7cea7e8bdd718a8093289ffa": {
-  "ms": 789.3,
-  "reply": "We keep job applications on file for 12 months. [1]"
- },
- "7e08cab289e2cbfc6eb1becd": {
-  "ms": 7913.5,
-  "reply": "SUPPORTED"
  },
  "7f0b3a65e396b5d97697e95e": {
   "ms": 591.1,
@@ -187,6 +183,10 @@
   "ms": 631.5,
   "reply": "SUPPORTED"
  },
+ "883e75cf65b94d7056ed1a58": {
+  "ms": 833.9,
+  "reply": "A standard NDA lasts 3 years [1]."
+ },
  "896407d11716d6bb94c02296": {
   "ms": 1123.7,
   "reply": "NOT_FOUND"
@@ -195,12 +195,16 @@
   "ms": 622.2,
   "reply": "SUPPORTED"
  },
+ "8d03dcd58173856622b316de": {
+  "ms": 1014.2,
+  "reply": "Expense claims must be submitted within 30 days of the purchase [1]. Approved claims are paid with the next payroll run, on the 25th of each month [2]."
+ },
  "8dae0e5d5f77e41eec42acb5": {
   "ms": 892.3,
   "reply": "Mara Lindqvist will step down as Chief Executive Officer in June 2027 [1]."
  },
- "9e9a1e484a7db6da12a49dce": {
-  "ms": 583.2,
+ "9852f72adeabe6014b475cab": {
+  "ms": 626.9,
   "reply": "NOT_FOUND"
  },
  "9f98850ddd3f69fb79595c74": {
@@ -219,8 +223,16 @@
   "ms": 1162.7,
   "reply": "The dashboard outage in August 2026 was caused by an expired TLS certificate on the internal gateway, which blocked all dashboard queries [3]. The renewal job for the certificate had been disabled during a migration in June [3]."
  },
+ "a2dca713aea9daaa2e4d8f03": {
+  "ms": 928.8,
+  "reply": "Standard applications are installed within 1 working day, while new applications require a security review that takes 10 working days [1]."
+ },
  "a49b266659f008a9661b0ce4": {
   "ms": 1022.4,
+  "reply": "SUPPORTED"
+ },
+ "a651d0ec24a5c1fb4d42f296": {
+  "ms": 622.9,
   "reply": "SUPPORTED"
  },
  "a791e0866eb3a59df74641f6": {
@@ -235,13 +247,13 @@
   "ms": 652.1,
   "reply": "SUPPORTED"
  },
- "b64da2e16b468b973fc27d73": {
-  "ms": 1267.2,
-  "reply": "NOT_FOUND"
- },
  "ba73fb52a69f47100f9bf513": {
   "ms": 627.1,
   "reply": "NOT_FOUND"
+ },
+ "bc5ddc0332d7965033cd67d9": {
+  "ms": 763.3,
+  "reply": "SUPPORTED"
  },
  "bd500e8cb9f290cd55b19243": {
   "ms": 1559.7,
@@ -266,10 +278,6 @@
  "c5edf80dec8cecd31fe0b65a": {
   "ms": 698.8,
   "reply": "SUPPORTED"
- },
- "cdb937b13712cac9aac8c329": {
-  "ms": 1017.2,
-  "reply": "Expense claims must be submitted within 30 days of the purchase [1]. Approved claims are paid with the next payroll run, on the 25th of each month [2]."
  },
  "d0225ad148cb09238b20d441": {
   "ms": 753.1,
@@ -298,6 +306,10 @@
  "e72d92bede4883084564e9a1": {
   "ms": 936.1,
   "reply": "The company has 19 months of runway at the current burn rate [1]."
+ },
+ "f3340abf9933a211afee48df": {
+  "ms": 619.2,
+  "reply": "NOT_FOUND"
  },
  "f77b0c358eea66b71eb2c2ad": {
   "ms": 1145.7,

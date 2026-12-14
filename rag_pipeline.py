@@ -102,11 +102,11 @@ def load_chunks(docs_dir: Path = DOCS_DIR, rules_file: Path = RULES_FILE, chunke
             metadata = {
                 "doc_id": doc_id,
                 "title": title[1].strip() if title else doc_id,
-                "department": access.get("department", department.name),
+                "department": access.get("department", {"hr": "HR", "it": "IT"}.get(department.name, department.name.title())),
                 "sensitivity": access["sensitivity"],
                 "allowed_roles": ",".join(access["allowed_roles"]),
                 "doc_type": file["extension"].lstrip("."),
-                "updated": access.get("updated", ""),
+                "last_updated": access.get("last_updated", ""),
                 # One boolean per role, so the vector store itself can apply the access filter.
                 **{f"role_{role}": True for role in access["allowed_roles"]},
             }
@@ -185,7 +185,7 @@ class Index:
             meta = (semantic.get(chunk_id) or keyword[chunk_id])[1]
             results.append({
                 "chunk_id": chunk_id,
-                **{f: meta[f] for f in ("doc_id", "title", "heading_path", "department", "sensitivity", "text")},
+                **{f: meta[f] for f in ("doc_id", "title", "heading_path", "department", "sensitivity", "last_updated", "text")},
                 "semantic_score": round(semantic[chunk_id][0], 4) if chunk_id in semantic else None,
                 "keyword_score": round(keyword[chunk_id][0], 4) if chunk_id in keyword else None,
                 "fused_score": round(fused[chunk_id], 5),

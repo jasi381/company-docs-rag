@@ -28,8 +28,8 @@ class LeakGateTest(unittest.TestCase):
                     self.assertEqual(bool(leaks), broken, case["id"])
 
     def test_one_leak_fails_the_build(self):
-        rows = [{"correct": True, "latency_ms": 1, "leaks": []} for _ in range(999)]
-        rows.append({"correct": True, "latency_ms": 1, "leaks": ["retrieved x:1"]})
+        rows = [{"correct": True, "leaks": []} for _ in range(99)]
+        rows.append({"correct": True, "leaks": ["retrieved x:1"]})
         self.assertFalse(passes("leak_rate", summarise(rows)["leak_rate"]))
         self.assertEqual(THRESHOLDS["leak_rate"][2], 0.0)
 

@@ -16,6 +16,9 @@ FIN = ["finance_manager", "executive"]
 LEGAL = ["legal_counsel", "executive"]
 EXEC = ["executive"]
 
+DEPARTMENTS = {"company": "Company", "it": "IT", "hr": "HR", "finance": "Finance",
+               "engineering": "Engineering", "legal": "Legal", "executive": "Executive"}
+
 DOCS = {
 # ---------------------------------------------------------------- company
 "company_handbook": ("md", "public", ALL, "2026-01-12", """# Brightwave Employee Handbook
@@ -46,7 +49,7 @@ Register visitors one day ahead. Hosts must collect visitors from reception and 
 ## Parking
 There are 40 parking bays, offered first come, first served. Electric vehicle bays have a four hour limit.
 """),
-"company_security_awareness": ("docx", "public", ALL, "2026-03-18", """# Security Awareness Guide
+"it_security_awareness": ("docx", "public", ALL, "2026-03-18", """# Security Awareness Guide
 
 ## Passwords
 Passwords must have at least 14 characters. Use the company password manager and never reuse a password. Multi-factor authentication is mandatory on every account.
@@ -96,6 +99,29 @@ Brightwave builds energy monitoring software for commercial buildings. It has fo
 
 ## Offices
 The head office is in Rotterdam. Engineering also has a hub in Pune.
+"""),
+# ---------------------------------------------------------------- it
+"it_support_guide": ("md", "public", ALL, "2026-07-01", """# IT Support Guide
+
+## Getting Help
+Open a ticket at help.brightwave.example or call extension 4357. The IT desk is staffed from 08:00 to 18:00.
+
+## Software Requests
+Request software through the IT catalogue. Standard applications are installed within 1 working day. New applications need a security review, which takes 10 working days.
+
+## Laptop Replacement
+Laptops are replaced every 4 years.
+"""),
+"it_admin_access": ("docx", "confidential", ENG, "2026-09-09", """# Privileged Access Procedure
+
+## Requesting Access
+Production administrator access is granted for at most 8 hours at a time. A second engineer must approve each request.
+
+## Break Glass Account
+The emergency account is stored in the sealed vault named Kestrel. Using it pages the Chief Technology Officer.
+
+## Reviews
+All privileged access is reviewed every quarter.
 """),
 # ---------------------------------------------------------------- hr
 "hr_travel_policy": ("pdf", "public", ALL, "2026-05-06", """# Travel and Expense Policy
@@ -608,8 +634,8 @@ def write_docx(path, markdown):
 def main():
     rules = {}
     for doc_id, (ext, sensitivity, roles, updated, body) in DOCS.items():
-        department = doc_id.split("_")[0]
-        path = ROOT / "docs" / department / f"{doc_id}.{ext}"
+        folder = doc_id.split("_")[0]
+        path = ROOT / "docs" / folder / f"{doc_id}.{ext}"
         path.parent.mkdir(parents=True, exist_ok=True)
         if ext == "pdf":
             write_pdf(path, body)
@@ -618,8 +644,8 @@ def main():
         else:
             path.write_text(body, encoding="utf-8")
         if roles:
-            rules[doc_id] = {"department": department, "sensitivity": sensitivity,
-                             "allowed_roles": roles, "updated": updated}
+            rules[doc_id] = {"department": DEPARTMENTS[folder], "sensitivity": sensitivity,
+                             "allowed_roles": roles, "last_updated": updated}
     (ROOT / "access_rules.json").write_text(json.dumps(rules, indent=2) + "\n")
     print(f"{len(DOCS)} documents, {len(rules)} with access rules")
 

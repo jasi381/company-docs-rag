@@ -29,7 +29,7 @@ SENSITIVITIES = ("public", "internal", "confidential", "restricted")
 # Applied to any document without a complete access rule. Never public.
 DEFAULT_ACCESS = {"sensitivity": "restricted", "allowed_roles": ["executive"]}
 
-TOP_K = 5
+TOP_K = 1
 CANDIDATES = 20  # how many results each ranking passes to the fusion step
 RRF_K = 60  # standard reciprocal rank fusion constant
 MAX_WORDS = 160  # stays under the 256-token limit of the embedding model

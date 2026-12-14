@@ -31,12 +31,13 @@ class EngineTest(unittest.TestCase):
     def setUpClass(cls):
         cls.index = rag.ingest(rag.Index(path=None, name="test_engine"))
 
-    def ask(self, role, reply="Q3 revenue was $18.4 million [1]."):
+    def ask(self, role, *replies):
         self.prompts = []
+        replies = list(replies or ["Q3 revenue was $18.4 million [1]."])
 
         def llm(messages):
             self.prompts.append(json.dumps(messages))
-            return reply
+            return replies.pop(0)
 
         with tempfile.TemporaryDirectory() as tmp:
             engine = QAEngine(self.index, llm, Path(tmp) / "traces")
@@ -48,15 +49,22 @@ class EngineTest(unittest.TestCase):
         self.assertEqual(list(result), ["question", "user_role", "answer", "citations", "grounded", "trace_id"])
         self.assertEqual(result["citations"][0]["chunk_id"], "finance_q3_report:1")
         self.assertEqual(trace["access_filter"], {"role_finance_manager": True})
-        self.assertEqual(set(trace["latency_ms"]), {"retrieval", "generation", "citation_check", "total"})
+        self.assertEqual(set(trace["latency_ms"]), {"retrieval", "generation", "total"})
         self.assertTrue(trace["prompt"] and trace["retrieved"][0]["semantic_score"])
 
     def test_restricted_text_never_reaches_the_model_or_the_trace(self):
-        result, trace = self.ask("intern", reply="NOT_FOUND")
+        result, trace = self.ask("intern", "NOT_FOUND")
         self.assertEqual((result["answer"], result["citations"], result["grounded"]), (REFUSAL, [], False))
         for text in (self.prompts[0], json.dumps(trace)):
             self.assertNotIn("18.4", text)
             self.assertNotIn("finance_q3_report", text)
+
+    def test_missing_citation_gets_one_retry_then_refuses(self):
+        result, trace = self.ask("finance_manager", "Revenue was $18.4 million.", "Revenue was $18.4 million [1].")
+        self.assertTrue(result["grounded"])
+        self.assertEqual(len(trace["raw_replies"]), 2)
+        result, _ = self.ask("finance_manager", "No source.", "Still no source.")
+        self.assertEqual((result["answer"], len(self.prompts)), (REFUSAL, 2))
 
     def test_unknown_role_is_refused_without_calling_the_model(self):
         result, _ = self.ask("admin")

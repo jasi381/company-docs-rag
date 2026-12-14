@@ -1,0 +1,32 @@
+name: evals
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/chroma
+          key: chroma-all-MiniLM-L6-v2
+      - run: pip install -r requirements.txt
+      - name: Unit tests
+        run: python -m unittest discover tests
+      - name: Eval suite (fails on any missed threshold or leak)
+        run: python evals/run_evals.py
+        env:
+          # Optional. Only needed when a change produces prompts that are not in evals/llm_cache.json.
+          COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}

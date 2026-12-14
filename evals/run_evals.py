@@ -52,7 +52,7 @@ class CachedLLM:
         self.path, self.live, self.pause = path, live, seconds_between_calls
         self.stored = json.loads(path.read_text()) if path.exists() else {}
         self.used: dict[str, dict] = {}
-        self.last_ms = 0.0
+        self.total_ms = 0.0
         self.live_calls = 0
 
     def __call__(self, messages: list[dict]) -> str:
@@ -66,7 +66,7 @@ class CachedLLM:
             entry = {"reply": reply, "ms": round((time.perf_counter() - start) * 1000, 1)}
             self.live_calls += 1
         self.used[key] = entry
-        self.last_ms = entry["ms"]
+        self.total_ms += entry["ms"]
         return entry["reply"]
 
     def save(self) -> None:
@@ -84,12 +84,13 @@ def find_leaks(case: dict, result: dict, trace: dict, rules: dict) -> list[str]:
 
 def run_case(case: dict, engine: QAEngine, llm: CachedLLM, rules: dict) -> dict:
     row = {"id": case["id"], "type": case["type"], "role": case["role"], "question": case["question"]}
+    ms_before = llm.total_ms
     result = engine.ask(case["question"], case["role"])
     trace = engine.trace(result["trace_id"])
-    generation_ms = llm.last_ms if trace["prompt"] else 0
-    row["latency_ms"] = round(trace["latency_ms"]["retrieval"] + trace["latency_ms"]["citation_check"] + generation_ms, 1)
+    # Replayed replies return instantly, so use the model time recorded when they were live.
+    row["latency_ms"] = round(trace["latency_ms"]["retrieval"] + llm.total_ms - ms_before, 1)
     row["answer"], row["grounded"] = result["answer"], result["grounded"]
-    row["raw_reply"] = trace["raw_reply"]
+    row["raw_replies"] = trace["raw_replies"]
     row["leaks"] = find_leaks(case, result, trace, rules)
 
     if case["type"] != "answerable":

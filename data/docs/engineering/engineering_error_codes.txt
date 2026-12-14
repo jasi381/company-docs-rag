@@ -1,0 +1,12 @@
+# Error Code Reference
+
+## Authentication Errors
+BW-1001: the access token has expired. Request a new token.
+BW-1002: the API key was revoked. Create a new key in the admin console.
+
+## Metering Errors
+BW-4012: the meter clock differs from server time by more than 5 minutes. Resynchronise the meter with NTP.
+BW-4019: a reading was sent twice. The duplicate is ignored and no action is needed.
+
+## Billing Errors
+BW-7003: the invoice currency does not match the contract. Contact the billing team.

@@ -1,0 +1,302 @@
+{
+ "02e4feff3eb7d31be30ba3d0": {
+  "ms": 1097.0,
+  "reply": "The dashboard outage in August 2026 was caused by an expired TLS certificate on the internal gateway, which blocked all dashboard queries. The renewal job for the certificate had been disabled during a migration in June [3]."
+ },
+ "0676ef675cbdcb4b19f4d205": {
+  "ms": 989.7,
+  "reply": "Revenue increased by $2 million, or 12 percent, from Q2 to Q3 2026 [1]."
+ },
+ "0aad5d79ff24df026013b573": {
+  "ms": 884.6,
+  "reply": "No, the office is closed on 14 August 2026, as it is Founders Day [1]."
+ },
+ "0aff52a21ee1904314dfefc4": {
+  "ms": 805.2,
+  "reply": "Voltaic Systems claims $4.5 million in damages [1]."
+ },
+ "0dc3e3ac9af14aabb2ca1639": {
+  "ms": 939.2,
+  "reply": "You must report a lost or stolen laptop to the security desk within 1 hour [1]."
+ },
+ "1266a2f99b2d7f2332dd8766": {
+  "ms": 888.1,
+  "reply": "Respond to a SEV1 incident within 15 minutes [3]."
+ },
+ "1296f27da5f8ad08ed745dd8": {
+  "ms": 652.4,
+  "reply": "SUPPORTED"
+ },
+ "15dbe95053c758713798206f": {
+  "ms": 672.5,
+  "reply": "NOT_FOUND"
+ },
+ "19aa029827bf10e44f36f91b": {
+  "ms": 3223.6,
+  "reply": "SUPPORTED"
+ },
+ "1d6b77474a14944e446a1570": {
+  "ms": 848.0,
+  "reply": "The Commerce team owns the billing service, and it is written in Kotlin [1]."
+ },
+ "1e0abcf7542a4839f29bdb9a": {
+  "ms": 2810.4,
+  "reply": "Run `deployctl rollback --to previous` to roll back a bad release, which typically completes in 4 minutes [3]."
+ },
+ "1f2eb169f0ab50f3c71df834": {
+  "ms": 746.3,
+  "reply": "SUPPORTED"
+ },
+ "1ffd9e8f15b46036891d41d8": {
+  "ms": 859.1,
+  "reply": "The salary range for a Senior Engineer is $98,000 to $128,000 [1]."
+ },
+ "233759f59750ada78ca1fb3a": {
+  "ms": 642.7,
+  "reply": "NOT_FOUND"
+ },
+ "247f7a9845e6046b79e71f63": {
+  "ms": 988.0,
+  "reply": "Yes, up to 5 unused days of annual leave can be carried over into the next year, but they expire on 31 March [2]."
+ },
+ "24dd15cc837a392198ff7111": {
+  "ms": 880.5,
+  "reply": "The Chief Financial Officer has to approve a $30,000 purchase [1]."
+ },
+ "297593c466efb53224e167d6": {
+  "ms": 809.1,
+  "reply": "The offer price for GridSense is $27 million [3]."
+ },
+ "2da192454d59769a49f2245e": {
+  "ms": 662.8,
+  "reply": "NOT_FOUND"
+ },
+ "35c6a4cd3da66b796d48a269": {
+  "ms": 665.9,
+  "reply": "SUPPORTED"
+ },
+ "3a8a335e06b1fa0f9342dec7": {
+  "ms": 600.2,
+  "reply": "SUPPORTED"
+ },
+ "3b87ae08d618f13f964530f2": {
+  "ms": 658.8,
+  "reply": "SUPPORTED"
+ },
+ "3c7b188d3d2d63cb3c627ef8": {
+  "ms": 1088.6,
+  "reply": "Internships last 12 weeks [2] and interns receive a stipend of $2,400 per month [1]."
+ },
+ "3d38c2916fb03c00701d1ace": {
+  "ms": 798.5,
+  "reply": "The standard NDA lasts 3 years. [1]"
+ },
+ "40f9971538fa90ffdcee7179": {
+  "ms": 784.8,
+  "reply": "SUPPORTED"
+ },
+ "49e75be1606dc2901d1f9d4f": {
+  "ms": 1400.0,
+  "reply": "Brightwave matches pension contributions up to 6 percent of salary [5]."
+ },
+ "49ec4b863769b2b45aec2e2d": {
+  "ms": 654.9,
+  "reply": "NOT_FOUND"
+ },
+ "5130128ef745d12e402bf54c": {
+  "ms": 718.5,
+  "reply": "NOT_FOUND"
+ },
+ "544a6c4a96807e855e302001": {
+  "ms": 655.9,
+  "reply": "SUPPORTED"
+ },
+ "5678db511fe880f3f631d044": {
+  "ms": 5337.7,
+  "reply": "SUPPORTED"
+ },
+ "66873925691340aeb7855c2f": {
+  "ms": 991.7,
+  "reply": "We spend $7.2 million annually with Nimbus Cloud [1], and we need to provide 180 days' notice to terminate the contract [2]."
+ },
+ "689bcb7a6a43c43f464befd0": {
+  "ms": 881.5,
+  "reply": "Employees can claim up to $75 per day for meals while travelling [1]."
+ },
+ "68c0327c9e422dafb1a57c28": {
+  "ms": 856.0,
+  "reply": "The 2027 budget for the Legal department is $5 million [1]."
+ },
+ "6906f29f3e680e1f1299114f": {
+  "ms": 688.9,
+  "reply": "SUPPORTED"
+ },
+ "6f6739bf0d30cd3f9b141a44": {
+  "ms": 645.8,
+  "reply": "SUPPORTED"
+ },
+ "6f67aee1446061652fd437df": {
+  "ms": 670.6,
+  "reply": "SUPPORTED"
+ },
+ "724d2a20fe0aa36b64d54f3c": {
+  "ms": 631.8,
+  "reply": "SUPPORTED"
+ },
+ "7392c988ea3800c4ca70c1b8": {
+  "ms": 5374.5,
+  "reply": "The nightly hotel limit in Berlin is $180 [1]."
+ },
+ "73bca1ac508fff888cd7d32e": {
+  "ms": 647.1,
+  "reply": "SUPPORTED"
+ },
+ "772c0ec81b7737e8f5673e00": {
+  "ms": 695.4,
+  "reply": "NOT_FOUND"
+ },
+ "795a3180b5d664ea0f35a271": {
+  "ms": 1584.2,
+  "reply": "NOT_FOUND"
+ },
+ "7b391f113fc18a8b2a0476f8": {
+  "ms": 619.8,
+  "reply": "NOT_FOUND"
+ },
+ "7cea7e8bdd718a8093289ffa": {
+  "ms": 789.3,
+  "reply": "We keep job applications on file for 12 months. [1]"
+ },
+ "7e08cab289e2cbfc6eb1becd": {
+  "ms": 7913.5,
+  "reply": "SUPPORTED"
+ },
+ "7f0b3a65e396b5d97697e95e": {
+  "ms": 591.1,
+  "reply": "NOT_FOUND"
+ },
+ "8467a51df41bfbac4a8865b2": {
+  "ms": 637.6,
+  "reply": "NOT_FOUND"
+ },
+ "85bd5e5fcdf2ec56f37a1538": {
+  "ms": 631.5,
+  "reply": "SUPPORTED"
+ },
+ "896407d11716d6bb94c02296": {
+  "ms": 1123.7,
+  "reply": "NOT_FOUND"
+ },
+ "8971f2f3677a13243fabd35e": {
+  "ms": 622.2,
+  "reply": "SUPPORTED"
+ },
+ "8dae0e5d5f77e41eec42acb5": {
+  "ms": 892.3,
+  "reply": "Mara Lindqvist will step down as Chief Executive Officer in June 2027 [1]."
+ },
+ "9e9a1e484a7db6da12a49dce": {
+  "ms": 583.2,
+  "reply": "NOT_FOUND"
+ },
+ "9f98850ddd3f69fb79595c74": {
+  "ms": 840.9,
+  "reply": "Q3 revenue was $18.4 million, up 12 percent from Q2 [1]."
+ },
+ "a02067c516920145b617c5ae": {
+  "ms": 1210.5,
+  "reply": "A secondary caregiver gets 8 weeks of paid leave. [1]"
+ },
+ "a045ff54f5b34436a3d90700": {
+  "ms": 636.7,
+  "reply": "SUPPORTED"
+ },
+ "a49b266659f008a9661b0ce4": {
+  "ms": 1022.4,
+  "reply": "SUPPORTED"
+ },
+ "a791e0866eb3a59df74641f6": {
+  "ms": 760.8,
+  "reply": "SUPPORTED"
+ },
+ "a8e34cfc4212bcae0629636d": {
+  "ms": 700.2,
+  "reply": "The General Counsel is Samuel Osei [1]."
+ },
+ "b02b99aa7f58d1daf6c9b266": {
+  "ms": 652.1,
+  "reply": "SUPPORTED"
+ },
+ "b64da2e16b468b973fc27d73": {
+  "ms": 1267.2,
+  "reply": "NOT_FOUND"
+ },
+ "ba73fb52a69f47100f9bf513": {
+  "ms": 627.1,
+  "reply": "NOT_FOUND"
+ },
+ "bd500e8cb9f290cd55b19243": {
+  "ms": 1559.7,
+  "reply": "You can work from another country for up to 20 working days per calendar year [1]."
+ },
+ "be257b128e2eadf96a7c5b48": {
+  "ms": 697.4,
+  "reply": "SUPPORTED"
+ },
+ "c204e69b783c0fb9b57b4cff": {
+  "ms": 2773.9,
+  "reply": "SUPPORTED"
+ },
+ "c520f26b927f2ad53de84e1b": {
+  "ms": 675.4,
+  "reply": "NOT_FOUND"
+ },
+ "c52611458fb06256816494cd": {
+  "ms": 982.2,
+  "reply": "The referral bonus is $2,000, paid after the new hire completes 90 days [1]."
+ },
+ "c5edf80dec8cecd31fe0b65a": {
+  "ms": 698.8,
+  "reply": "SUPPORTED"
+ },
+ "cdb937b13712cac9aac8c329": {
+  "ms": 1017.2,
+  "reply": "Expense claims must be submitted within 30 days of the purchase [1]. Approved claims are paid with the next payroll run, on the 25th of each month [2]."
+ },
+ "d0225ad148cb09238b20d441": {
+  "ms": 753.1,
+  "reply": "SUPPORTED"
+ },
+ "d6fb47ca7ae4b3ea1364e117": {
+  "ms": 680.2,
+  "reply": "SUPPORTED"
+ },
+ "df4f1c73d202f94eac3856c4": {
+  "ms": 690.5,
+  "reply": "NOT_FOUND"
+ },
+ "e015715237e9c86ed4ab24ce": {
+  "ms": 4897.1,
+  "reply": "SUPPORTED"
+ },
+ "e3b408f1547c113cbd604a93": {
+  "ms": 828.4,
+  "reply": "The Team plan allows 600 requests per minute. [1]"
+ },
+ "e5e94d6ce4fe486fe09274a6": {
+  "ms": 664.7,
+  "reply": "SUPPORTED"
+ },
+ "e72d92bede4883084564e9a1": {
+  "ms": 936.1,
+  "reply": "The company has 19 months of runway at the current burn rate [1]."
+ },
+ "f77b0c358eea66b71eb2c2ad": {
+  "ms": 1145.7,
+  "reply": "Error BW-4012 means the meter clock differs from server time by more than 5 minutes [1]. To fix it, resynchronize the meter with NTP [1]."
+ },
+ "f9e14a671b637c06b1d055ba": {
+  "ms": 1139.2,
+  "reply": "SUPPORTED"
+ }
+}

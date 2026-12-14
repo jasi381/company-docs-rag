@@ -105,6 +105,8 @@ python evals/run_evals.py            # exit code 1 on failure
 | Permission leak rate | Retrieved chunks are checked against `access_rules.json` itself. Known secrets are searched for in the retrieval, prompt, answer and citations |
 | Latency | p50 and p95, end to end and per stage |
 
+**A regression caught by CI.** [Pull request #1](https://github.com/jasi381/company-docs-rag/pull/1) sends 1 chunk to the model instead of 5. Answer correctness falls from 100% to 81% and the build fails. It stays open as an example.
+
 **How CI runs without a key.** Model replies are stored in `evals/llm_cache.json` under a hash of the exact prompt. An unchanged system replays them. A change to retrieval or prompts creates prompts that are not in the file, so run the evals locally and commit the updated file. Otherwise CI reports those questions as failed. You can instead add a `COHERE_API_KEY` repository secret so CI calls the model itself. Model latency in CI is the time recorded when the reply was live.
 
 ## Dataset

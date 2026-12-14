@@ -1,0 +1,6 @@
+-r requirements.txt
+fpdf2>=2.8
+matplotlib
+nbconvert
+ipykernel
+pandas
